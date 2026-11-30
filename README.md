@@ -1,4 +1,4 @@
-# Calculadora de Juros (Atividade - Slide 38)
+# Calculadora de Juros
 
 Aplicativo mobile/web em **React Native + Expo** desenvolvido para o **Desafio dos Juros**, aplicando os conceitos de **Componentes Dinâmicos** vistos em sala:
 
