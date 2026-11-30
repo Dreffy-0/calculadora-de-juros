@@ -1,0 +1,25 @@
+{
+  "name": "calculadora-de-juros",
+  "version": "1.0.0",
+  "description": "Calculadora de Juros em React Native + Expo (Atividade Slide 38)",
+  "main": "index.ts",
+  "dependencies": {
+    "@react-native-community/slider": "^5.0.1",
+    "expo": "~58.1.0",
+    "expo-status-bar": "~58.0.5",
+    "react": "19.3.0",
+    "react-native": "0.88.1"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "typescript": "~6.0.3"
+  },
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "test": "node tests/calculo.test.js"
+  },
+  "private": true
+}
